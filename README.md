@@ -66,11 +66,9 @@ Apesar de um ciclo curto de treino inicial (2 épocas baseline), o modelo demons
 ## 🖼️ Visualização dos Outputs
 
 ### Detecção em Imagens de Teste
-*(Adicione aqui a imagem `val_batch0_pred.jpg` salva na pasta `assets/`)*
 ![Exemplo de Detecção](assets/val_batch0_pred.jpg)
 
 ### Matriz de Confusão & Curvas de Treino
-*(Adicione aqui a imagem `results.png` ou `confusion_matrix.png`)*
 ![Gráficos de Treinamento](assets/results.png)
 
 ---
